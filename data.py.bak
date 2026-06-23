@@ -1,0 +1,92 @@
+TRANSCRIPTS = [
+    {
+        "id": "tsm_13202210",
+        "title": "TSM Earnings Call (Jan 13)",
+        "text": """and for our industry-leading advanced and specialty technologies, where we see strong interest from all four growth platforms, which are smartphone, HPC, IoT, and automotive. Entering 2022, we expect the supply chain to maintain a higher level of inventory as compared to the historical seasonal level given the industry's continued need to ensure supply security.
+While the short-term imbalance may or may not persist, we continue to observe the structural increase in long-term semiconductor demand underpinned by the industry mega trend of 5G and HPC-related applications. We also observed the higher silicon content in many end devices, including automotive, PCs, servers, networking, and smartphones. As a result, we expect our capacity to remain tight throughout 2022 as we believe our technology leadership will enable TSMC to capture the strong demand for our advanced and specialty technologies. Next, let me talk about TSMC's long-term growth outlook and profitability.
+We are entering a period of higher structural growth. As the technology becomes more pervasive and essential in people's lives, and the digital transformation accelerates, the semiconductor industry value in supply chain is increasing. As we embark upon the 5G era, an intelligent and more connected world will fuel a massive requirement for computation power and prepare greater need for energy-efficient computing, which demand greater use of leading-edge technologies. The multiyear mega trend of 5G and HPC-related applications will drive multiunit volume growth and more importantly, spur substantial semiconductor content enrichment in HPC, smartphone, automotive, and IoT applications to address the structural increase in the long-term market demand profile.
+TSMC is working closely with our customers to plan our capacity and investing in leading-edge and specialty technology to support their group demand. At the same time, we are committed to achieve a sustainable and proper return that enable us to invest to support our customers' growth and deliver long-term profitable growth for our shareholders. Over the last three years, we have raised our capex spending from USD 14.9 billion in 2019 to USD 30 bill"""
+    },
+    {
+        "id": "qcom_28202154",
+        "title": "QCOM Earnings Call (Apr 28)",
+        "text": """than prior generations due to its impact on multiple industries. We believe that our model of early research and development, consistent standards leadership, flexible licensing, and global implementation support will continue to add value to our partners and stockholders for years to come. Overall, we continue to see unprecedented demand across all of our technologies and businesses as the current environment is accelerating the scale of connectivity and processing at the edge. Despite the industrywide semiconductor supply shortage, we're utilizing our scale and working across our entire global supply chain to maximize our ability to capture this opportunity.
+We expect material improvements by the end of the calendar year due to planned capacity builds and multi-sourcing initiatives. As one of the leading drivers of advanced semiconductor technology platforms, we're also excited to see more foundry investment in the United States consistent with the United States government's strategic priorities. Finally, we're extremely proud of our collaboration with NASA's Jet Propulsion Laboratory on Ingenuity, the Mars helicopter powered by Snapdragon. Snapdragon made it to Mars and helped power the first-ever autonomous flight on another planet.
+This is yet another example of our ingenuity. I would now like to turn the call over to Akash.
+Akash Palkhiwala -- Chief Financial Officer
+Thank you, Cristiano, and good afternoon, everyone. We are pleased to report strong second-quarter results with non-GAAP revenues of $7.9 billion and non-GAAP EPS of $1.90, which was $0.15 above the high end of our guidance range. These results reflect year-over-year increases of 52% and 116% in revenue and EPS, respectively, driven by strength across QTL and QCT. In QTL, we recorded revenues of $1.6 billion and EBT margins of 74%, both above the high end of our guidance range.
+The outperformance was primarily driven by stronger handset shipments, especially in China. In addition, our results include a benefit of approximately $80 million from adjustments to prior-quarter royalty estimates. In QCT, we delivered revenues of $6.3 billion and EBT of $1.6 billion. On a year-over-year basis, revenu"""
+    },
+    {
+        "id": "asml_21202190",
+        "title": "ASML Earnings Call (Jul 21)",
+        "text": """pt to manage geographical semiconductor manufacturing risks. This will likely create some level of inefficiency in the semiconductor supply chain and thus additional equipment demand, although we believe that this potential inefficiency will be managed rationally by a few very large manufacturers which are crucial in building this additional infrastructure. We expect these trends to continue for the next several years, which fuels long-term demand for both Logic and Memory and drives demand for our entire product portfolio.
+For EUV, future demand growth is primarily driven by Logic, with increasing EUV layer counts and stronger wafer demand on advanced nodes. We're also seeing growing demand for EUV in Memory as customers are ramping EUV in volume production with plans to implement EUV on future nodes across three DRAM customers. With the strong order intake this quarter, this brings our backlog -- our total backlog to EUR17.5 billion, which includes EUV of EUR10.9 billion, which is a reflection of the very healthy market environment we are in today and it covers approximately 80% of the planned EUV output for 2022.
+For future Deep UV demand, it's driven by the growing wafer demand in both Memory and Logic. We see both advanced and mature nodes increasing over time. Immersion is required for the more advanced nodes in Memory and Logic, with dry technology required for both advanced and mature technology. We see the Deep UV demand, certainly for dry products, being stronger for longer.
+In order to meet our customers' increasing long-term demand, we are working hard with our supply chain to increase our capacity. We continue to drive down manufacturing cycle times, both in our factory and in our supply chain. And jointly with our suppliers, we are looking across the supply chain to determine where we need to add people, equipment or buildings to increase our output capability for EUV as well as Deep UV. Each of these activities have different time horizons to materialize.
+For Deep UV, in response to market demand, we will need to increase our capacity in 2022 and beyond, and have therefore started to execute plans to significantly increase our capacity, primarily """
+    },
+    {
+        "id": "intc_22202150",
+        "title": "INTC Earnings Call (Apr 22)",
+        "text": """already exist out there. So we're closing -- we're not going to -- when we intercept on some of these windows, we're not going to be as far away, I think, as people might think in terms of being able to demonstrate a lot of knowledge around many of the IP blocks that our customers depend on today.
+Pat Gelsinger -- Chief Executive Officer
+Yeah. And let me just add to that. I think it's a great point, George, because every IP that I generate from the industry increases the IP available to my internal design teams. Every piece of IP I develop internally is going to be made available to the industry, right, for their use as well.
+This becomes a powerful reinforcing cycle, right? Also, wherever we're being benchmarked against the industry for our process technology as we move to industry-standard PDKs, right, we're seeing strong embrace from the EDA suppliers. So we see all of this as it makes our process better. It makes our products better. It increases our efficiency and takes our clock rate of innovation up with the industry.
+It's a powerful strategy.
+Operator
+Our next question will come from the line of Chris Danely from Citigroup. You may begin.
+Chris Danely -- Citi -- Analyst
+Thanks, guys. So it seems like we're in the middle of this never-ending fuselage of ARM products out there, both from a merchant and a captive perspective. So Pat, I just appreciate your thoughts on, I guess, where you see things shaking out on an x86 versus ARM, both in the PC and the data center space. And would you guys ever consider maybe licensing the x86 technology to some of your hyper-scale customers and having them design their own products with the foundry?
+Pat Gelsinger -- Chief Executive Officer
+The simple answer to the last part of the question is, yes, that's what we just announced, right? x86 cores will be available on our foundry services and available for people to design with them. So that will include the cloud service providers to take advantage of that. So the simple answer is yes. And we do believe that the ability for our customers to take advantage of x86 this way will be a meaningful shift in how people think about ARM versus x86 because part of it was we weren't """
+    },
+    {
+        "id": "nvda_14201953",
+        "title": "NVDA Earnings Call (Nov 14)",
+        "text": """as shown that gamers tend to be less sensitive to these macro trends, and in fact, also somewhat insensitive to price changes, at least at the enthusiast level. So, given that China is such a big part of the gaming segment, can you just discuss the gaming demand trends out of this geography?
+Jensen Huang -- Founder, President and Chief Executive Officer
+Gaming is solid in China and is also the fastest adopter of our gaming notebooks. This gaming RTX notebooks or GeForce notebooks is really a brand new category. This category never existed before because we couldn't get the technology in there. So that it's both delightful to own as well as a powerful to enjoy.
+And so we saw a really great success with RTX notebooks and GeForce notebooks in China and RTX adoption has been fast your. Your comments makes sense because most of the games are free to play these days. The primary games that people play are eSports, which you want the best gear, but you could. And after you buy the gear you pretty much enjoy forever and mobile which is largely free to play, you invest in invest in some of your own personal outfits and after that I think you can enjoy for quite a long time. And so the gear is the gear is really important.
+One of the areas where we've done really great work, particularly in China has to do with social. We have this platform called GeForce Experience and as an extension of that there is a new feature called RTX Broadcast Engine, and it basically applies AI to broadcasting your content to share it, you could make movies, you could capture your favorite scenes and turn it into art applying AI and one of the coolest features is that you could overlay yourself on top of the game and share it with all the social networks without the green screen behind you. We use AI to stitch you out basically cut you out of the background. And irrespective of what noisy background you've got. And so, as you know, China is really a super hyper social community -- communities back there and they all kinds of really our core social platforms to share games, user-generated content and short videos and all kinds of things like that. And so GeForce has that one additional feature t"""
+    },
+    {
+        "id": "avgo_03202150",
+        "title": "AVGO Earnings Call (Jun 03)",
+        "text": """e pull forward of some of these technologies due to the pandemic. So once this all sort of normalizes, what do you think is the right long-term growth rate for the business? Are you still thinking 5%? Or do you think maybe just given the strength of the bookings recently that it could be better than that? Thanks. 
+Hock Tan -- President and Chief Executive Officer
+That's a hell of a question, and I'll tell you this. Right now, we're in the midst of a very strong demand, and that's also created perhaps, as we all know about, a severe imbalance between demand and supply, demand and supply works to catch up. But if you look at it long enough, I think the dynamics underlying -- the fundamental dynamics underlying the semiconductor industry hasn't yet changed. At least I haven't seen it change.
+So, Tim, that's the best answer I can give you, which is I haven't changed my thinking, if we look over the next 10 years, how this industry will behave because it is a relatively mature industry. It's evolutionary. Technology is still evolving, which is great for us. And it keeps getting better and better.
+But it's evolving. Disruption, as people like to say in this industry, is less of an event. It's evolutionary. And I have not seen anything that tells me there's a fundamental change.
+Timothy Arcuri -- UBS -- Analyst
+Thanks.
+Operator
+Thank you. Our next question comes from Craig Hettenbach of Morgan Stanley. Your line is open.
+Craig Hettenbach -- Morgan Stanley -- Analyst
+Thanks. Hock, just given the ongoing strength in free cash flow and improved balance sheet, can you just talk about your thoughts on the M&A environment and also -- and/or buybacks, how you're thinking about cash deployment as you go forward?
+Kirsten Spears -- Chief Financial Officer
+Yeah. I'll take that one. This is Kirsten. Relative to capital allocation, first and foremost, we're dedicated to paying 50% of our free cash flows to our shareholders.
+And so that would be first. Secondly, M&A, if we can -- accretive M&A, it would be the second objective. Then thirdly, stock buybacks, and at the end, there would be debt repayments. So I think that's how we're looking at capital allocation in that order.
+There """
+    },
+    {
+        "id": "amd_26202150",
+        "title": "AMD Earnings Call (Jan 26)",
+        "text": """oss all of the largest cloud vendors. And -- and that's actually progressed very nicely. So I think, overall, that -- that's leading to some of our positive commentary in cloud is that we have seen both progress on internal as well as the external sell with motion.
+Joe Moore -- Morgan Stanley -- Analyst
+Great. Thank you. And then I wonder in terms of data center GPU, you've talked about some of the emerging applications. Because gaming has been an investment that some of your customers have made, what's the status of that and how -- how big a portion of your data center GPU business do you expect to be driven by cloud gaming in 2021?
+Lisa Su -- President and Chief Executive Officer
+Sure. So I think the cloud gaming portion of the business was a larger portion of the business in sort of past years for the data center GPU. In 2021, we -- we do have additional cloud gaming engagements that will ramp. But I would say it would be the smaller portion of the business and HPC would become let's call it the larger portion of the business in 2021.
+Joe Moore -- Morgan Stanley -- Analyst
+Great. Thank you very much.
+Lisa Su -- President and Chief Executive Officer
+Thanks, Joe.
+Operator
+Thank you. Our final question today is coming from Timothy Arcuri from UBS. Your line is now live.
+Timothy Arcuri -- UBS -- Analyst
+Hi. Thanks -- thanks for fitting me in here. So I guess my first question, Lisa, based on your commentary on data center revenues and your splits and you answered the question before about ASPs in Q4. It sounds like server CPU share is running like 12.5% on your $20 million TAM-based that you use.
+So you have Milan ramping and you're talking about a lot of visibility on that ramp this year. So I'm sort of wondering if maybe you can give us what your guidance implies or sort of what the next milepost to think of would be in terms of server CPU share as you sort of exit the year and maybe look into next year?
+Lisa Su -- President and Chief Executive Officer
+Yeah. So Tim, thanks for the question. What -- what I would say is I don't have a new market share target and I think just given all of the -- the variance in the market. But what I will say is we've given you a """
+    },
+]

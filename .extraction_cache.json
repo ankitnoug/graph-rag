@@ -1,0 +1,1424 @@
+{
+  "f5fe86bc08952768": {
+    "doc_id": "article_1",
+    "doc_title": "Apple, Google and Microsoft top list of the most innovative companies in 2018",
+    "entities": [
+      {
+        "id": "apple",
+        "name": "Apple Inc.",
+        "type": "COMPANY",
+        "description": "Apple Inc., a leading technology company known for its consumer electronics and software."
+      },
+      {
+        "id": "google",
+        "name": "Google LLC",
+        "type": "COMPANY",
+        "description": "Google LLC, a multinational technology company specializing in internet services and products."
+      },
+      {
+        "id": "microsoft",
+        "name": "Microsoft Corp.",
+        "type": "COMPANY",
+        "description": "Microsoft Corp., a global technology company that develops, licenses, and supports software, services, devices, and solutions."
+      },
+      {
+        "id": "tesla",
+        "name": "Tesla Inc.",
+        "type": "COMPANY",
+        "description": "Tesla Inc., an electric vehicle and clean energy company."
+      },
+      {
+        "id": "amazon",
+        "name": "Amazon.com Inc.",
+        "type": "COMPANY",
+        "description": "Amazon.com Inc., a multinational e-commerce and cloud computing company."
+      },
+      {
+        "id": "uber",
+        "name": "Uber Technologies Inc.",
+        "type": "COMPANY",
+        "description": "Uber Technologies Inc., a ride-hailing and transportation network company."
+      },
+      {
+        "id": "alibaba",
+        "name": "Alibaba Group Holding Ltd.",
+        "type": "COMPANY",
+        "description": "Alibaba Group Holding Ltd., a Chinese multinational conglomerate specializing in e-commerce, retail, and technology."
+      },
+      {
+        "id": "boston_consulting_group",
+        "name": "Boston Consulting Group",
+        "type": "COMPANY",
+        "description": "Boston Consulting Group, a global management consulting firm."
+      },
+      {
+        "id": "drew_angerer",
+        "name": "Drew Angerer",
+        "type": "PERSON",
+        "description": "Drew Angerer, a photographer for Getty Images."
+      },
+      {
+        "id": "getty_images",
+        "name": "Getty Images",
+        "type": "COMPANY",
+        "description": "Getty Images, a stock photography agency."
+      },
+      {
+        "id": "CNBC_Make_It",
+        "name": "CNBC Make It",
+        "type": "COMPANY",
+        "description": "CNBC Make It, a media brand covering entrepreneurship and career advice."
+      },
+      {
+        "id": "spacex",
+        "name": "SpaceX",
+        "type": "COMPANY",
+        "description": "SpaceX, an aerospace manufacturer and space transport services company."
+      }
+    ],
+    "relationships": [
+      {
+        "source": "apple",
+        "target": "google",
+        "type": "COMPETES_WITH",
+        "description": "Apple competes with Google in the technology sector."
+      },
+      {
+        "source": "apple",
+        "target": "microsoft",
+        "type": "COMPETES_WITH",
+        "description": "Apple competes with Microsoft in the software and services market."
+      },
+      {
+        "source": "google",
+        "target": "microsoft",
+        "type": "COMPETES_WITH",
+        "description": "Google competes with Microsoft in cloud and productivity services."
+      },
+      {
+        "source": "microsoft",
+        "target": "apple",
+        "type": "COMPETES_WITH",
+        "description": "Microsoft competes with Apple in the operating system and device market."
+      },
+      {
+        "source": "boston_consulting_group",
+        "target": "apple",
+        "type": "REPORTS_ON",
+        "description": "Boston Consulting Group reports on Apple in its innovation rankings."
+      },
+      {
+        "source": "boston_consulting_group",
+        "target": "google",
+        "type": "REPORTS_ON",
+        "description": "Boston Consulting Group reports on Google in its innovation rankings."
+      },
+      {
+        "source": "boston_consulting_group",
+        "target": "microsoft",
+        "type": "REPORTS_ON",
+        "description": "Boston Consulting Group reports on Microsoft in its innovation rankings."
+      },
+      {
+        "source": "boston_consulting_group",
+        "target": "tesla",
+        "type": "REPORTS_ON",
+        "description": "Boston Consulting Group reports on Tesla in its innovation rankings."
+      },
+      {
+        "source": "boston_consulting_group",
+        "target": "amazon",
+        "type": "REPORTS_ON",
+        "description": "Boston Consulting Group reports on Amazon in its innovation rankings."
+      },
+      {
+        "source": "boston_consulting_group",
+        "target": "uber",
+        "type": "REPORTS_ON",
+        "description": "Boston Consulting Group reports on Uber in its innovation rankings."
+      },
+      {
+        "source": "boston_consulting_group",
+        "target": "alibaba",
+        "type": "REPORTS_ON",
+        "description": "Boston Consulting Group reports on Alibaba in its innovation rankings."
+      },
+      {
+        "source": "boston_consulting_group",
+        "target": "spacex",
+        "type": "REPORTS_ON",
+        "description": "Boston Consulting Group reports on SpaceX in its innovation rankings."
+      },
+      {
+        "source": "drew_angerer",
+        "target": "getty_images",
+        "type": "WORKS_AT",
+        "description": "Drew Angerer works at Getty Images."
+      },
+      {
+        "source": "CNBC_Make_It",
+        "target": "boston_consulting_group",
+        "type": "REPORTS_ON",
+        "description": "CNBC Make It reports on Boston Consulting Group's innovation rankings."
+      }
+    ]
+  },
+  "d951249367c131e5": {
+    "doc_id": "article_0",
+    "doc_title": "Amazon, Berkshire, JPMorgan create healthcare company to cut costs",
+    "entities": [
+      {
+        "id": "amazon",
+        "name": "Amazon",
+        "type": "COMPANY",
+        "description": "Amazon is a multinational technology company known for e-commerce and cloud computing."
+      },
+      {
+        "id": "berkshire_hathaway",
+        "name": "Berkshire Hathaway",
+        "type": "COMPANY",
+        "description": "Berkshire Hathaway is a multinational conglomerate holding company led by Warren Buffett."
+      },
+      {
+        "id": "jpmorgan_chase",
+        "name": "JPMorgan Chase",
+        "type": "COMPANY",
+        "description": "JPMorgan Chase is a global financial services firm."
+      },
+      {
+        "id": "healthcare_company",
+        "name": "Healthcare Company",
+        "type": "COMPANY",
+        "description": "The newly formed healthcare company aims to cut costs for U.S. employees of its parent companies."
+      },
+      {
+        "id": "aleksandra_michalska",
+        "name": "Aleksandra Michalska",
+        "type": "PERSON",
+        "description": "Aleksandra Michalska is a journalist reporting for Reuters."
+      },
+      {
+        "id": "reuters",
+        "name": "Reuters",
+        "type": "COMPANY",
+        "description": "Reuters is an international news organization."
+      },
+      {
+        "id": "healthcare_cost_reduction",
+        "name": "Healthcare Cost Reduction",
+        "type": "METRIC",
+        "description": "Healthcare cost reduction refers to the savings achieved by the healthcare company."
+      },
+      {
+        "id": "healthcare",
+        "name": "Healthcare",
+        "type": "TECHNOLOGY",
+        "description": "Healthcare refers to the medical services and related industry."
+      }
+    ],
+    "relationships": [
+      {
+        "source": "amazon",
+        "target": "healthcare_company",
+        "type": "PARTNERS_WITH",
+        "description": "Amazon partners with the healthcare company to help reduce employee healthcare costs."
+      },
+      {
+        "source": "berkshire_hathaway",
+        "target": "healthcare_company",
+        "type": "PARTNERS_WITH",
+        "description": "Berkshire Hathaway partners with the healthcare company to help reduce employee healthcare costs."
+      },
+      {
+        "source": "jpmorgan_chase",
+        "target": "healthcare_company",
+        "type": "PARTNERS_WITH",
+        "description": "JPMorgan Chase partners with the healthcare company to help reduce employee healthcare costs."
+      },
+      {
+        "source": "healthcare_company",
+        "target": "amazon",
+        "type": "PARTNERS_WITH",
+        "description": "The healthcare company partners with Amazon as one of its founding partners."
+      },
+      {
+        "source": "healthcare_company",
+        "target": "berkshire_hathaway",
+        "type": "PARTNERS_WITH",
+        "description": "The healthcare company partners with Berkshire Hathaway as one of its founding partners."
+      },
+      {
+        "source": "healthcare_company",
+        "target": "jpmorgan_chase",
+        "type": "PARTNERS_WITH",
+        "description": "The healthcare company partners with JPMorgan Chase as one of its founding partners."
+      },
+      {
+        "source": "aleksandra_michalska",
+        "target": "reuters",
+        "type": "WORKS_AT",
+        "description": "Aleksandra Michalska works at Reuters."
+      },
+      {
+        "source": "reuters",
+        "target": "healthcare_company",
+        "type": "REPORTS_ON",
+        "description": "Reuters reports on the formation of the healthcare company."
+      },
+      {
+        "source": "reuters",
+        "target": "amazon",
+        "type": "REPORTS_ON",
+        "description": "Reuters reports on Amazon's involvement in the healthcare company."
+      },
+      {
+        "source": "reuters",
+        "target": "berkshire_hathaway",
+        "type": "REPORTS_ON",
+        "description": "Reuters reports on Berkshire Hathaway's involvement in the healthcare company."
+      },
+      {
+        "source": "reuters",
+        "target": "jpmorgan_chase",
+        "type": "REPORTS_ON",
+        "description": "Reuters reports on JPMorgan Chase's involvement in the healthcare company."
+      },
+      {
+        "source": "healthcare_company",
+        "target": "healthcare",
+        "type": "PRODUCES",
+        "description": "The healthcare company produces healthcare services for its employees."
+      },
+      {
+        "source": "healthcare_company",
+        "target": "healthcare_cost_reduction",
+        "type": "PRODUCES",
+        "description": "The healthcare company produces healthcare cost reduction for its employees."
+      }
+    ]
+  },
+  "2b0558f172131a48": {
+    "doc_id": "article_2",
+    "doc_title": "How Apple Says It Will Protect Your Privacy With These HomePod Features - Fortune",
+    "entities": [
+      {
+        "id": "apple",
+        "name": "Apple Inc.",
+        "type": "COMPANY",
+        "description": "Apple Inc., a technology company known for its consumer electronics and software."
+      },
+      {
+        "id": "homepod",
+        "name": "HomePod",
+        "type": "PRODUCT",
+        "description": "Apple's smart speaker designed for high-quality audio and privacy features."
+      },
+      {
+        "id": "siri",
+        "name": "Siri",
+        "type": "TECHNOLOGY",
+        "description": "Apple's virtual personal assistant integrated into its devices."
+      },
+      {
+        "id": "amazon_echo",
+        "name": "Amazon Echo",
+        "type": "PRODUCT",
+        "description": "Amazon's smart speaker powered by Alexa."
+      },
+      {
+        "id": "google_home",
+        "name": "Google Home",
+        "type": "PRODUCT",
+        "description": "Google's smart speaker powered by Google Assistant."
+      },
+      {
+        "id": "refinery29",
+        "name": "Refinery29",
+        "type": "COMPANY",
+        "description": "An online media company covering lifestyle and culture."
+      },
+      {
+        "id": "fortune",
+        "name": "Fortune",
+        "type": "COMPANY",
+        "description": "A business magazine that reports on industry news."
+      },
+      {
+        "id": "don_reisinger",
+        "name": "Don Reisinger",
+        "type": "PERSON",
+        "description": "A journalist who writes for Fortune."
+      },
+      {
+        "id": "icloud",
+        "name": "iCloud",
+        "type": "TECHNOLOGY",
+        "description": "Apple's cloud storage and cloud computing service."
+      },
+      {
+        "id": "iphone",
+        "name": "iPhone",
+        "type": "PRODUCT",
+        "description": "Apple's flagship smartphone."
+      },
+      {
+        "id": "amazon",
+        "name": "Amazon",
+        "type": "COMPANY",
+        "description": "An e-commerce and technology company that produces the Echo."
+      },
+      {
+        "id": "google",
+        "name": "Google",
+        "type": "COMPANY",
+        "description": "A technology company that produces the Home."
+      }
+    ],
+    "relationships": [
+      {
+        "source": "apple",
+        "target": "homepod",
+        "type": "PRODUCES",
+        "description": "Apple produces the HomePod smart speaker."
+      },
+      {
+        "source": "apple",
+        "target": "siri",
+        "type": "PRODUCES",
+        "description": "Apple produces the Siri virtual assistant."
+      },
+      {
+        "source": "homepod",
+        "target": "icloud",
+        "type": "DEPENDS_ON",
+        "description": "HomePod depends on iCloud for account management."
+      },
+      {
+        "source": "siri",
+        "target": "icloud",
+        "type": "DEPENDS_ON",
+        "description": "Siri depends on iCloud for user data."
+      },
+      {
+        "source": "siri",
+        "target": "iphone",
+        "type": "DEPENDS_ON",
+        "description": "Siri depends on iPhone for voice interaction."
+      },
+      {
+        "source": "apple",
+        "target": "amazon",
+        "type": "COMPETES_WITH",
+        "description": "Apple competes with Amazon in the smart speaker market."
+      },
+      {
+        "source": "apple",
+        "target": "google",
+        "type": "COMPETES_WITH",
+        "description": "Apple competes with Google in the smart speaker market."
+      },
+      {
+        "source": "apple",
+        "target": "amazon_echo",
+        "type": "COMPETES_WITH",
+        "description": "Apple competes with Amazon Echo as a smart speaker."
+      },
+      {
+        "source": "apple",
+        "target": "google_home",
+        "type": "COMPETES_WITH",
+        "description": "Apple competes with Google Home as a smart speaker."
+      },
+      {
+        "source": "refinery29",
+        "target": "apple",
+        "type": "REPORTS_ON",
+        "description": "Refinery29 reports on Apple\u2019s product releases."
+      },
+      {
+        "source": "fortune",
+        "target": "apple",
+        "type": "REPORTS_ON",
+        "description": "Fortune reports on Apple\u2019s business developments."
+      },
+      {
+        "source": "don_reisinger",
+        "target": "fortune",
+        "type": "WORKS_AT",
+        "description": "Don Reisinger works at Fortune."
+      },
+      {
+        "source": "don_reisinger",
+        "target": "apple",
+        "type": "REPORTS_ON",
+        "description": "Don Reisinger reports on Apple in his articles."
+      },
+      {
+        "source": "refinery29",
+        "target": "apple",
+        "type": "MENTIONS",
+        "description": "Refinery29 mentions Apple in its coverage."
+      },
+      {
+        "source": "fortune",
+        "target": "apple",
+        "type": "MENTIONS",
+        "description": "Fortune mentions Apple in its articles."
+      }
+    ]
+  },
+  "636b99441330510a": {
+    "doc_id": "article_4",
+    "doc_title": "UPDATE 1-China's Leshi flags $1.8 bln annual loss, cites LeEco cash crunch",
+    "entities": [
+      {
+        "id": "leshi_internet",
+        "name": "Leshi Internet",
+        "type": "COMPANY",
+        "description": "Chinese video-streaming firm Leshi Internet, listed on the Shenzhen stock exchange."
+      },
+      {
+        "id": "leeco",
+        "name": "LeEco",
+        "type": "COMPANY",
+        "description": "LeEco, a technology conglomerate founded by Jia Yueting."
+      },
+      {
+        "id": "jia_yueting",
+        "name": "Jia Yueting",
+        "type": "PERSON",
+        "description": "Founder and former chairman of Leshi Internet, also the largest shareholder."
+      },
+      {
+        "id": "sunac_china",
+        "name": "Sunac China",
+        "type": "COMPANY",
+        "description": "Sunac China, a property developer that became Leshi Internet's second-largest shareholder."
+      },
+      {
+        "id": "faraday_future",
+        "name": "Faraday Future",
+        "type": "COMPANY",
+        "description": "Faraday Future, an electric vehicle company."
+      },
+      {
+        "id": "netflix",
+        "name": "Netflix",
+        "type": "COMPANY",
+        "description": "Netflix, a global streaming service."
+      },
+      {
+        "id": "tesla",
+        "name": "Tesla",
+        "type": "COMPANY",
+        "description": "Tesla, an electric vehicle manufacturer."
+      },
+      {
+        "id": "reuters",
+        "name": "Reuters",
+        "type": "COMPANY",
+        "description": "Reuters, an international news organization."
+      },
+      {
+        "id": "sijia_jiang",
+        "name": "Sijia Jiang",
+        "type": "PERSON",
+        "description": "Sijia Jiang, a journalist for Reuters."
+      },
+      {
+        "id": "muralikumar_anantharaman",
+        "name": "Muralikumar Anantharaman",
+        "type": "PERSON",
+        "description": "Muralikumar Anantharaman, an editor for Reuters."
+      }
+    ],
+    "relationships": [
+      {
+        "source": "sijia_jiang",
+        "target": "reuters",
+        "type": "WORKS_AT",
+        "description": "Sijia Jiang works at Reuters."
+      },
+      {
+        "source": "muralikumar_anantharaman",
+        "target": "reuters",
+        "type": "WORKS_AT",
+        "description": "Muralikumar Anantharaman works at Reuters."
+      },
+      {
+        "source": "jia_yueting",
+        "target": "leeco",
+        "type": "LEADS",
+        "description": "Jia Yueting leads LeEco."
+      },
+      {
+        "source": "jia_yueting",
+        "target": "leshi_internet",
+        "type": "LEADS",
+        "description": "Jia Yueting leads Leshi Internet."
+      },
+      {
+        "source": "jia_yueting",
+        "target": "leshi_internet",
+        "type": "OWNS",
+        "description": "Jia Yueting owns Leshi Internet."
+      },
+      {
+        "source": "sunac_china",
+        "target": "leshi_internet",
+        "type": "INVESTS_IN",
+        "description": "Sunac China invests in Leshi Internet."
+      },
+      {
+        "source": "sunac_china",
+        "target": "leshi_internet",
+        "type": "OWNS",
+        "description": "Sunac China owns Leshi Internet."
+      },
+      {
+        "source": "leshi_internet",
+        "target": "faraday_future",
+        "type": "INVESTS_IN",
+        "description": "Leshi Internet invests in Faraday Future."
+      },
+      {
+        "source": "leshi_internet",
+        "target": "internet_connected_tv",
+        "type": "PRODUCES",
+        "description": "Leshi Internet produces internet-connected TVs."
+      },
+      {
+        "source": "leshi_internet",
+        "target": "video_entertainment",
+        "type": "PRODUCES",
+        "description": "Leshi Internet produces video entertainment."
+      },
+      {
+        "source": "leshi_internet",
+        "target": "leeco",
+        "type": "DEPENDS_ON",
+        "description": "Leshi Internet depends on LeEco for financial and operational matters."
+      },
+      {
+        "source": "reuters",
+        "target": "leshi_internet",
+        "type": "REPORTS_ON",
+        "description": "Reuters reports on Leshi Internet."
+      },
+      {
+        "source": "reuters",
+        "target": "leshi_internet",
+        "type": "MENTIONS",
+        "description": "Reuters mentions Leshi Internet."
+      },
+      {
+        "source": "leshi_internet",
+        "target": "netflix",
+        "type": "MENTIONS",
+        "description": "Leshi Internet is compared to Netflix."
+      },
+      {
+        "source": "leshi_internet",
+        "target": "tesla",
+        "type": "MENTIONS",
+        "description": "Leshi Internet is compared to Tesla."
+      }
+    ]
+  },
+  "fb5c053b3714f587": {
+    "doc_id": "article_5",
+    "doc_title": "AmeriLife\u00ae Names James Quinn Chief Financial Officer",
+    "entities": [
+      {
+        "id": "amerilife",
+        "name": "AmeriLife",
+        "type": "COMPANY",
+        "description": "American insurance company offering annuity, life and health insurance solutions."
+      },
+      {
+        "id": "james_quinn",
+        "name": "James Quinn",
+        "type": "PERSON",
+        "description": "Chief Financial Officer of AmeriLife."
+      },
+      {
+        "id": "scott_perry",
+        "name": "Scott Perry",
+        "type": "PERSON",
+        "description": "CEO of AmeriLife."
+      },
+      {
+        "id": "karen_surplus",
+        "name": "Karen Surplus",
+        "type": "PERSON",
+        "description": "Former CFO of AmeriLife."
+      },
+      {
+        "id": "marsh_mclennan_agency",
+        "name": "Marsh & McLennan Agency",
+        "type": "COMPANY",
+        "description": "Middle market platform of Marsh."
+      },
+      {
+        "id": "goldman_sachs",
+        "name": "Goldman Sachs",
+        "type": "COMPANY",
+        "description": "Global investment banking firm."
+      },
+      {
+        "id": "olympus_partners",
+        "name": "Olympus Partners",
+        "type": "COMPANY",
+        "description": "Middle market private equity firm."
+      },
+      {
+        "id": "j_c_flowers_and_company",
+        "name": "J.C. Flowers and Company",
+        "type": "COMPANY",
+        "description": "Private equity firm that acquired AmeriLife."
+      },
+      {
+        "id": "prnewswire",
+        "name": "PRNewswire",
+        "type": "COMPANY",
+        "description": "Newswire service reporting on AmeriLife."
+      },
+      {
+        "id": "georgetown_university",
+        "name": "Georgetown University",
+        "type": "COMPANY",
+        "description": "University where James Quinn earned a degree."
+      },
+      {
+        "id": "stanford_university",
+        "name": "Stanford University",
+        "type": "COMPANY",
+        "description": "University where James Quinn earned an MBA."
+      }
+    ],
+    "relationships": [
+      {
+        "source": "james_quinn",
+        "target": "amerilife",
+        "type": "WORKS_AT",
+        "description": "James Quinn works as Chief Financial Officer at AmeriLife."
+      },
+      {
+        "source": "james_quinn",
+        "target": "marsh_mclennan_agency",
+        "type": "WORKS_AT",
+        "description": "James Quinn previously served as Senior Vice President of Corporate Development at Marsh & McLennan Agency."
+      },
+      {
+        "source": "james_quinn",
+        "target": "goldman_sachs",
+        "type": "WORKS_AT",
+        "description": "James Quinn began his career with Goldman Sachs."
+      },
+      {
+        "source": "james_quinn",
+        "target": "olympus_partners",
+        "type": "WORKS_AT",
+        "description": "James Quinn spent over a decade with Olympus Partners."
+      },
+      {
+        "source": "james_quinn",
+        "target": "georgetown_university",
+        "type": "MENTIONS",
+        "description": "James Quinn graduated from Georgetown University."
+      },
+      {
+        "source": "james_quinn",
+        "target": "stanford_university",
+        "type": "MENTIONS",
+        "description": "James Quinn earned an MBA from Stanford University."
+      },
+      {
+        "source": "scott_perry",
+        "target": "amerilife",
+        "type": "WORKS_AT",
+        "description": "Scott Perry serves as CEO of AmeriLife."
+      },
+      {
+        "source": "karen_surplus",
+        "target": "amerilife",
+        "type": "WORKS_AT",
+        "description": "Karen Surplus served as AmeriLife's Chief Financial Officer."
+      },
+      {
+        "source": "amerilife",
+        "target": "j_c_flowers_and_company",
+        "type": "ACQUIRED",
+        "description": "AmeriLife was sold to J.C. Flowers and Company in 2015."
+      },
+      {
+        "source": "j_c_flowers_and_company",
+        "target": "amerilife",
+        "type": "ACQUIRED",
+        "description": "J.C. Flowers and Company acquired AmeriLife."
+      },
+      {
+        "source": "prnewswire",
+        "target": "amerilife",
+        "type": "REPORTS_ON",
+        "description": "PRNewswire reported on AmeriLife's appointment of James Quinn."
+      },
+      {
+        "source": "amerilife",
+        "target": "james_quinn",
+        "type": "LEADS",
+        "description": "AmeriLife is led by Chief Financial Officer James Quinn."
+      },
+      {
+        "source": "amerilife",
+        "target": "scott_perry",
+        "type": "LEADS",
+        "description": "AmeriLife is led by CEO Scott Perry."
+      },
+      {
+        "source": "amerilife",
+        "target": "karen_surplus",
+        "type": "LEADS",
+        "description": "AmeriLife is led by former CFO Karen Surplus in transitionary role."
+      }
+    ]
+  },
+  "f8582cb7717ca5b4": {
+    "doc_id": "article_3",
+    "doc_title": "Google says its security patches not slowing down systems",
+    "entities": [
+      {
+        "id": "google",
+        "name": "Google",
+        "type": "COMPANY",
+        "description": "Alphabet Inc\u2019s Google, a multinational technology company"
+      },
+      {
+        "id": "intel",
+        "name": "Intel",
+        "type": "COMPANY",
+        "description": "American multinational corporation that designs and manufactures microprocessors"
+      },
+      {
+        "id": "amd",
+        "name": "AMD",
+        "type": "COMPANY",
+        "description": "American semiconductor company that produces CPUs and GPUs"
+      },
+      {
+        "id": "arm",
+        "name": "ARM",
+        "type": "COMPANY",
+        "description": "British semiconductor and software design company"
+      },
+      {
+        "id": "microsoft",
+        "name": "Microsoft",
+        "type": "COMPANY",
+        "description": "American multinational technology company"
+      },
+      {
+        "id": "reuters",
+        "name": "Reuters",
+        "type": "COMPANY",
+        "description": "International news organization"
+      },
+      {
+        "id": "ben_treynor_sloss",
+        "name": "Ben Treynor Sloss",
+        "type": "PERSON",
+        "description": "Google executive"
+      },
+      {
+        "id": "munsif_vengattil",
+        "name": "Munsif Vengattil",
+        "type": "PERSON",
+        "description": "Reuters journalist"
+      },
+      {
+        "id": "saumyadeb_chakrabarty",
+        "name": "Saumyadeb Chakrabarty",
+        "type": "PERSON",
+        "description": "Reuters editor"
+      },
+      {
+        "id": "spectre",
+        "name": "Spectre",
+        "type": "TECHNOLOGY",
+        "description": "Spectre is a class of security vulnerabilities that allow attackers to read memory"
+      },
+      {
+        "id": "meltdown",
+        "name": "Meltdown",
+        "type": "TECHNOLOGY",
+        "description": "Meltdown is a security vulnerability that allows attackers to read memory"
+      },
+      {
+        "id": "spectre_patch",
+        "name": "Spectre Patch",
+        "type": "PRODUCT",
+        "description": "Software patch released by Google to mitigate Spectre vulnerabilities"
+      }
+    ],
+    "relationships": [
+      {
+        "source": "google",
+        "target": "intel",
+        "type": "DEPENDS_ON",
+        "description": "Google depends on Intel chips for its cloud services"
+      },
+      {
+        "source": "google",
+        "target": "amd",
+        "type": "DEPENDS_ON",
+        "description": "Google depends on AMD chips for its cloud services"
+      },
+      {
+        "source": "google",
+        "target": "arm",
+        "type": "DEPENDS_ON",
+        "description": "Google depends on ARM chips for its cloud services"
+      },
+      {
+        "source": "google",
+        "target": "microsoft",
+        "type": "COMPETES_WITH",
+        "description": "Google competes with Microsoft in cloud services"
+      },
+      {
+        "source": "reuters",
+        "target": "google",
+        "type": "REPORTS_ON",
+        "description": "Reuters reports on Google\u2019s security patches"
+      },
+      {
+        "source": "ben_treynor_sloss",
+        "target": "google",
+        "type": "WORKS_AT",
+        "description": "Ben Treynor Sloss works at Google"
+      },
+      {
+        "source": "munsif_vengattil",
+        "target": "reuters",
+        "type": "WORKS_AT",
+        "description": "Munsif Vengattil works at Reuters"
+      },
+      {
+        "source": "saumyadeb_chakrabarty",
+        "target": "reuters",
+        "type": "WORKS_AT",
+        "description": "Saumyadeb Chakrabarty works at Reuters"
+      },
+      {
+        "source": "google",
+        "target": "spectre_patch",
+        "type": "PRODUCES",
+        "description": "Google produces the Spectre patch"
+      },
+      {
+        "source": "google",
+        "target": "spectre",
+        "type": "PRODUCES",
+        "description": "Google produces the Spectre patch to mitigate Spectre vulnerabilities"
+      },
+      {
+        "source": "google",
+        "target": "meltdown",
+        "type": "PRODUCES",
+        "description": "Google produces the Meltdown patch to mitigate Meltdown vulnerability"
+      }
+    ]
+  },
+  "fd820d2272df809c": {
+    "doc_id": "doc_896811b4",
+    "doc_title": "Microsoft, Google race to embed AI into cloud as Amazon holds ground",
+    "entities": [
+      {
+        "id": "microsoft",
+        "name": "Microsoft",
+        "type": "COMPANY",
+        "description": "Technology company focused on cloud and AI."
+      },
+      {
+        "id": "google",
+        "name": "Google",
+        "type": "COMPANY",
+        "description": "Technology company known for search and cloud services."
+      },
+      {
+        "id": "amazon_web_services",
+        "name": "Amazon Web Services",
+        "type": "COMPANY",
+        "description": "Cloud infrastructure provider and subsidiary of Amazon."
+      },
+      {
+        "id": "openai",
+        "name": "OpenAI",
+        "type": "COMPANY",
+        "description": "Artificial intelligence research organization."
+      },
+      {
+        "id": "anthropic",
+        "name": "Anthropic",
+        "type": "COMPANY",
+        "description": "AI safety company."
+      },
+      {
+        "id": "meta",
+        "name": "Meta",
+        "type": "COMPANY",
+        "description": "Social media and AI company."
+      },
+      {
+        "id": "deepmind",
+        "name": "DeepMind",
+        "type": "COMPANY",
+        "description": "Artificial intelligence research division of Google."
+      },
+      {
+        "id": "nvidia",
+        "name": "NVIDIA",
+        "type": "COMPANY",
+        "description": "Manufacturer of GPUs used in AI infrastructure."
+      },
+      {
+        "id": "intel",
+        "name": "Intel",
+        "type": "COMPANY",
+        "description": "Semiconductor company producing AI accelerators."
+      },
+      {
+        "id": "amd",
+        "name": "AMD",
+        "type": "COMPANY",
+        "description": "Semiconductor company producing AI accelerators."
+      },
+      {
+        "id": "apple",
+        "name": "Apple",
+        "type": "COMPANY",
+        "description": "Technology company focusing on consumer devices."
+      },
+      {
+        "id": "sundar_pichai",
+        "name": "Sundar Pichai",
+        "type": "PERSON",
+        "description": "CEO of Google."
+      }
+    ],
+    "relationships": [
+      {
+        "source": "microsoft",
+        "target": "openai",
+        "type": "INVESTS_IN",
+        "description": "Microsoft invests in OpenAI."
+      },
+      {
+        "source": "google",
+        "target": "deepmind",
+        "type": "OWNS",
+        "description": "Google owns DeepMind."
+      },
+      {
+        "source": "amazon_web_services",
+        "target": "anthropic",
+        "type": "PARTNERS_WITH",
+        "description": "Amazon Web Services partners with Anthropic."
+      },
+      {
+        "source": "amazon_web_services",
+        "target": "anthropic",
+        "type": "INVESTS_IN",
+        "description": "Amazon Web Services invests in Anthropic."
+      },
+      {
+        "source": "microsoft",
+        "target": "google",
+        "type": "COMPETES_WITH",
+        "description": "Microsoft competes with Google."
+      },
+      {
+        "source": "microsoft",
+        "target": "amazon_web_services",
+        "type": "COMPETES_WITH",
+        "description": "Microsoft competes with Amazon Web Services."
+      },
+      {
+        "source": "google",
+        "target": "microsoft",
+        "type": "COMPETES_WITH",
+        "description": "Google competes with Microsoft."
+      },
+      {
+        "source": "google",
+        "target": "amazon_web_services",
+        "type": "COMPETES_WITH",
+        "description": "Google competes with Amazon Web Services."
+      },
+      {
+        "source": "meta",
+        "target": "microsoft",
+        "type": "COMPETES_WITH",
+        "description": "Meta competes with Microsoft."
+      },
+      {
+        "source": "meta",
+        "target": "google",
+        "type": "COMPETES_WITH",
+        "description": "Meta competes with Google."
+      },
+      {
+        "source": "microsoft",
+        "target": "nvidia",
+        "type": "DEPENDS_ON",
+        "description": "Microsoft depends on NVIDIA for GPU clusters."
+      },
+      {
+        "source": "intel",
+        "target": "nvidia",
+        "type": "COMPETES_WITH",
+        "description": "Intel competes with NVIDIA."
+      },
+      {
+        "source": "amd",
+        "target": "nvidia",
+        "type": "COMPETES_WITH",
+        "description": "AMD competes with NVIDIA."
+      },
+      {
+        "source": "sundar_pichai",
+        "target": "google",
+        "type": "WORKS_AT",
+        "description": "Sundar Pichai works at Google."
+      },
+      {
+        "source": "apple",
+        "target": "microsoft",
+        "type": "COMPETES_WITH",
+        "description": "Apple competes with Microsoft."
+      }
+    ]
+  },
+  "d8a9dcdc254dd115": {
+    "doc_id": "doc_bcbb4685",
+    "doc_title": "Microsoft, Google race to embed AI into cloud as Amazon holds ground",
+    "entities": [
+      {
+        "id": "microsoft",
+        "name": "Microsoft",
+        "type": "COMPANY",
+        "description": "Technology company focused on cloud and AI services"
+      },
+      {
+        "id": "google",
+        "name": "Google",
+        "type": "COMPANY",
+        "description": "Technology company focused on cloud and AI services"
+      },
+      {
+        "id": "amazon_web_services",
+        "name": "Amazon Web Services",
+        "type": "COMPANY",
+        "description": "Cloud infrastructure provider"
+      },
+      {
+        "id": "openai",
+        "name": "OpenAI",
+        "type": "COMPANY",
+        "description": "Artificial intelligence research organization"
+      },
+      {
+        "id": "deepmind",
+        "name": "DeepMind",
+        "type": "COMPANY",
+        "description": "Artificial intelligence research division of Google"
+      },
+      {
+        "id": "anthropic",
+        "name": "Anthropic",
+        "type": "COMPANY",
+        "description": "AI safety company"
+      },
+      {
+        "id": "meta",
+        "name": "Meta",
+        "type": "COMPANY",
+        "description": "Social media and AI company"
+      },
+      {
+        "id": "nvidia",
+        "name": "Nvidia",
+        "type": "COMPANY",
+        "description": "Manufacturer of GPUs used in AI infrastructure"
+      },
+      {
+        "id": "intel",
+        "name": "Intel",
+        "type": "COMPANY",
+        "description": "Manufacturer of AI accelerator products"
+      },
+      {
+        "id": "amd",
+        "name": "AMD",
+        "type": "COMPANY",
+        "description": "Manufacturer of AI accelerator products"
+      },
+      {
+        "id": "apple",
+        "name": "Apple",
+        "type": "COMPANY",
+        "description": "Technology company focusing on on-device AI models"
+      },
+      {
+        "id": "sundar_pichai",
+        "name": "Sundar Pichai",
+        "type": "PERSON",
+        "description": "CEO of Google"
+      }
+    ],
+    "relationships": [
+      {
+        "source": "sundar_pichai",
+        "target": "google",
+        "type": "WORKS_AT",
+        "description": "Sundar Pichai is the CEO of Google"
+      },
+      {
+        "source": "microsoft",
+        "target": "openai",
+        "type": "PARTNERS_WITH",
+        "description": "Microsoft invested in OpenAI to integrate GPT tools into Azure"
+      },
+      {
+        "source": "microsoft",
+        "target": "amazon_web_services",
+        "type": "COMPETES_WITH",
+        "description": "Microsoft competes with Amazon Web Services in cloud AI"
+      },
+      {
+        "source": "microsoft",
+        "target": "google",
+        "type": "COMPETES_WITH",
+        "description": "Microsoft competes with Google in cloud AI"
+      },
+      {
+        "source": "google",
+        "target": "amazon_web_services",
+        "type": "COMPETES_WITH",
+        "description": "Google competes with Amazon Web Services in cloud AI"
+      },
+      {
+        "source": "google",
+        "target": "deepmind",
+        "type": "PARTNERS_WITH",
+        "description": "Google uses DeepMind for its Gemini model"
+      },
+      {
+        "source": "amazon_web_services",
+        "target": "anthropic",
+        "type": "PARTNERS_WITH",
+        "description": "Amazon Web Services partnered with Anthropic and invested in it"
+      },
+      {
+        "source": "amazon_web_services",
+        "target": "meta",
+        "type": "PARTNERS_WITH",
+        "description": "Amazon Web Services uses Meta models on Bedrock"
+      },
+      {
+        "source": "amazon_web_services",
+        "target": "stability_ai",
+        "type": "PARTNERS_WITH",
+        "description": "Amazon Web Services uses Stability AI models on Bedrock"
+      },
+      {
+        "source": "amazon_web_services",
+        "target": "nvidia",
+        "type": "SUPPLIES",
+        "description": "Amazon Web Services relies on Nvidia GPUs for training and serving models"
+      },
+      {
+        "source": "google",
+        "target": "nvidia",
+        "type": "SUPPLIES",
+        "description": "Google relies on Nvidia GPUs for training and serving models"
+      },
+      {
+        "source": "microsoft",
+        "target": "nvidia",
+        "type": "SUPPLIES",
+        "description": "Microsoft relies on Nvidia GPUs for training and serving models"
+      },
+      {
+        "source": "intel",
+        "target": "nvidia",
+        "type": "COMPETES_WITH",
+        "description": "Intel competes with Nvidia in AI accelerator market"
+      },
+      {
+        "source": "amd",
+        "target": "nvidia",
+        "type": "COMPETES_WITH",
+        "description": "AMD competes with Nvidia in AI accelerator market"
+      },
+      {
+        "source": "apple",
+        "target": "nvidia",
+        "type": "DEPENDS_ON",
+        "description": "Apple uses Nvidia GPUs for on-device AI models"
+      }
+    ]
+  },
+  "51e43d2cd3ef63c8": {
+    "doc_id": "doc_3b322097",
+    "doc_title": "NVIDIA's GPU dominance reshapes the AI supply chain",
+    "entities": [
+      {
+        "id": "nvidia",
+        "name": "NVIDIA",
+        "type": "COMPANY",
+        "description": "A leading semiconductor company specializing in GPUs and AI infrastructure."
+      },
+      {
+        "id": "google",
+        "name": "Google",
+        "type": "COMPANY",
+        "description": "A multinational technology company known for search, cloud services, and AI research."
+      },
+      {
+        "id": "microsoft",
+        "name": "Microsoft",
+        "type": "COMPANY",
+        "description": "A global technology company offering software, cloud, and AI solutions."
+      },
+      {
+        "id": "amazon",
+        "name": "Amazon",
+        "type": "COMPANY",
+        "description": "An e-commerce and cloud computing giant with significant AI investments."
+      },
+      {
+        "id": "amd",
+        "name": "AMD",
+        "type": "COMPANY",
+        "description": "A semiconductor company producing CPUs and GPUs, competing with NVIDIA."
+      },
+      {
+        "id": "tsmc",
+        "name": "TSMC",
+        "type": "COMPANY",
+        "description": "Taiwan Semiconductor Manufacturing Company, the world's largest dedicated independent semiconductor foundry."
+      },
+      {
+        "id": "intel",
+        "name": "Intel",
+        "type": "COMPANY",
+        "description": "A major semiconductor manufacturer offering CPUs and foundry services."
+      },
+      {
+        "id": "softbank",
+        "name": "Softbank",
+        "type": "COMPANY",
+        "description": "A Japanese conglomerate investing in technology companies, including ARM."
+      },
+      {
+        "id": "arm",
+        "name": "ARM",
+        "type": "COMPANY",
+        "description": "A chip designer known for energy-efficient processors."
+      },
+      {
+        "id": "openai",
+        "name": "OpenAI",
+        "type": "COMPANY",
+        "description": "An AI research organization developing advanced language models."
+      },
+      {
+        "id": "jensen_huang",
+        "name": "Jensen Huang",
+        "type": "PERSON",
+        "description": "Chief executive officer of NVIDIA."
+      },
+      {
+        "id": "h100",
+        "name": "H100",
+        "type": "PRODUCT",
+        "description": "NVIDIA's high-performance GPU designed for AI workloads."
+      }
+    ],
+    "relationships": [
+      {
+        "source": "jensen_huang",
+        "target": "nvidia",
+        "type": "LEADS",
+        "description": "Jensen Huang leads NVIDIA as its chief executive officer."
+      },
+      {
+        "source": "nvidia",
+        "target": "h100",
+        "type": "PRODUCES",
+        "description": "NVIDIA produces the H100 GPU for AI workloads."
+      },
+      {
+        "source": "nvidia",
+        "target": "google",
+        "type": "COMPETES_WITH",
+        "description": "NVIDIA competes with Google in the AI accelerator market."
+      },
+      {
+        "source": "nvidia",
+        "target": "microsoft",
+        "type": "COMPETES_WITH",
+        "description": "NVIDIA competes with Microsoft in AI infrastructure."
+      },
+      {
+        "source": "nvidia",
+        "target": "amazon",
+        "type": "COMPETES_WITH",
+        "description": "NVIDIA competes with Amazon in AI chip supply."
+      },
+      {
+        "source": "nvidia",
+        "target": "amd",
+        "type": "COMPETES_WITH",
+        "description": "NVIDIA competes with AMD in GPU and AI chip markets."
+      },
+      {
+        "source": "nvidia",
+        "target": "intel",
+        "type": "COMPETES_WITH",
+        "description": "NVIDIA competes with Intel in AI accelerator and foundry services."
+      },
+      {
+        "source": "nvidia",
+        "target": "softbank",
+        "type": "COMPETES_WITH",
+        "description": "NVIDIA competes with Softbank, which is developing its own AI accelerator."
+      },
+      {
+        "source": "nvidia",
+        "target": "openai",
+        "type": "COMPETES_WITH",
+        "description": "NVIDIA competes with OpenAI, which seeks to reduce dependence on NVIDIA hardware."
+      },
+      {
+        "source": "tsmc",
+        "target": "nvidia",
+        "type": "SUPPLIES",
+        "description": "TSMC supplies manufacturing for NVIDIA's leading-edge chips."
+      },
+      {
+        "source": "microsoft",
+        "target": "amd",
+        "type": "PARTNERS_WITH",
+        "description": "Microsoft partners with AMD to evaluate GPU architectures."
+      },
+      {
+        "source": "softbank",
+        "target": "arm",
+        "type": "OWNS",
+        "description": "Softbank owns ARM, a chip designer."
+      }
+    ]
+  }
+}
